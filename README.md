@@ -1,6 +1,6 @@
 # 2D製図CAD
 
-**[Windows版のZIPをダウンロード](https://github.com/shiokonbu-sys/2DCAD/releases/latest/download/2DCAD-Windows.zip)**　現在の配布版は **v0.3.1** です（Windows 10・11、64ビット x64）。
+**[Windows版のZIPをダウンロード](https://github.com/shiokonbu-sys/2DCAD/releases/latest/download/2DCAD-Windows.zip)**　現在の配布版は **v0.3.2** です（Windows 10・11、64ビット x64）。
 
 ダウンロードした `2DCAD-Windows.zip` を右クリックして **「すべて展開」** を選び、展開先の **`2DCAD.exe`** をダブルクリックしてください。
 
