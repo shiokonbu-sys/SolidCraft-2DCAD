@@ -1,5 +1,9 @@
 # 2D製図CAD
 
+**[Windows版のZIPをダウンロード](https://github.com/shiokonbu-sys/2DCAD/releases/latest/download/2DCAD-Windows.zip)**　現在の配布版は **v0.3.1** です（Windows 10・11、64ビット x64）。
+
+ダウンロードした `2DCAD-Windows.zip` を右クリックして **「すべて展開」** を選び、展開先の **`2DCAD.exe`** をダブルクリックしてください。
+
 このソフトはSOLID CRAFTの素晴らしいプロジェクトに参加したく作りました。
 2D製図CADは、部品の作図から寸法・公差・製造指示の記入までできる機械製図ツールです。白紙から作図でき、SolidCraftで設計した部品は、必要な投影図と断面図を用紙に配置して仕上げられます。
 
@@ -11,7 +15,7 @@ SOLID CRAFT と連携ができ、作成した３Ｄを取り込み編集でき�
 
 ※このソフトは現在β版となり、予期できない動作や求めた動作ができない可能性があります。
 
-**Windowsで始める**　このリポジトリの **Releases → Assets** から **`2DCAD-Windows.zip`** をダウンロードし、「すべて展開」して **`2DCAD.exe`** を起動します。通常の2D作図・保存・印刷はオフラインで使えます。SolidCraftや外部AIは、連携を使うときに設定します。
+通常の2D作図・保存・印刷はオフラインで使えます。SolidCraftや外部AIは、連携を使うときに設定します。
 
 ![部分拡大図のサンプルを開いた2D製図CAD。中央に元図と拡大図、左に作図コマンド、右にプロパティ](docs/figures/cad-overview.png)
 
@@ -44,7 +48,7 @@ Windows版でWebView2が見つからないと表示されたら、Microsoftの *
 
 配布する `2DCAD.exe` はコード署名されておらず、初回にSmartScreenが警告を表示する場合があります。その場合は、入手先とWindows用ZIPのSHA-256を確認してください。PowerShellで `Get-FileHash .\2DCAD-Windows.zip` を実行し、同じリリースのソースZIP内の `WINDOWS-RELEASE.txt` と照合できます。入手先を信頼でき、値が一致した場合に限り、警告の「詳細情報」で実行するか判断してください。
 
-現在の配布版は **v0.3.0** です。使用中の版は、Windows版・単体HTML版ともに画面左上の製品名の下に表示します。
+使用中の版は、Windows版・単体HTML版ともに画面左上の製品名の下に表示します。Windows版の更新確認にWindows標準のTLS設定を使います。v0.3.0で更新の確認に失敗する場合は、この版のWindows用ZIPを新しいフォルダーに展開して起動してください。
 
 Windows版は「設定」→「Windows版の自動更新」をオンにすると、起動時にGitHub Releasesの正式版を確認します。新版の準備ができると、左上に「次回起動時に更新」と版番号が出ます。図面を保存してすべての2DCADを閉じ、いつもの `2DCAD.exe` またはSolidCraftから開くと切り替わります。連携登録は引き継がれます。自動更新をオフにすると予約も取り消せます。オフラインでも作図できます。
 
