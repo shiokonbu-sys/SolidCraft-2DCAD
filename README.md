@@ -1,6 +1,6 @@
 # 2D製図CAD
 
-**[Windows版のZIPをダウンロード](https://github.com/shiokonbu-sys/2DCAD/releases/latest/download/2DCAD-Windows.zip)**　現在の配布版は **v0.3.2** です（Windows 10・11、64ビット x64）。
+**[Windows版のZIPをダウンロード](https://github.com/shiokonbu-sys/SolidCraft-2DCAD/releases/latest/download/2DCAD-Windows.zip)**　現在の配布版は **v0.3.3** です（Windows 10・11、64ビット x64）。
 
 ダウンロードした `2DCAD-Windows.zip` を右クリックして **「すべて展開」** を選び、展開先の **`2DCAD.exe`** をダブルクリックしてください。
 
@@ -52,7 +52,7 @@ Windows版でWebView2が見つからないと表示されたら、Microsoftの *
 
 Windows版は「設定」→「Windows版の自動更新」をオンにすると、起動時にGitHub Releasesの正式版を確認します。新版の準備ができると、左上に「次回起動時に更新」と版番号が出ます。図面を保存してすべての2DCADを閉じ、いつもの `2DCAD.exe` またはSolidCraftから開くと切り替わります。連携登録は引き継がれます。自動更新をオフにすると予約も取り消せます。オフラインでも作図できます。
 
-配布元は [shiokonbu-sys/2DCAD の Releases](https://github.com/shiokonbu-sys/2DCAD/releases) です。公開前のv0.3.0で「配布元は未設定です」と表示される場合は、展開先の `app/update-repository.txt` に `shiokonbu-sys/2DCAD` を1行で記入してください。配布者は版番号と同じタグで正式リリースを作成し、Assetsに `2DCAD-Windows.zip` を添付します。
+配布元は [shiokonbu-sys/SolidCraft-2DCAD の Releases](https://github.com/shiokonbu-sys/SolidCraft-2DCAD/releases) です。v0.3.2以前で改名後に更新できない場合や「配布元は未設定です」と表示される場合は、展開先の `app/update-repository.txt` に `shiokonbu-sys/SolidCraft-2DCAD` を1行で記入し、設定から更新を確認してください。v0.3.3以降は公式リポジトリのIDで最新版を確認します。配布者は版番号と同じタグで正式リリースを作成し、Assetsに `2DCAD-Windows.zip` を添付します。
 
 手動で更新する場合とv0.2.0以前から移行する場合は、新しいZIPを別のフォルダーに展開し、新しい `2DCAD.exe` を一度起動してください。
 
