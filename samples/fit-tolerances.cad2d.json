@@ -1,0 +1,424 @@
+{
+  "format": "cad2d",
+  "version": 1,
+  "units": "mm",
+  "sheet": {
+    "size": "A3",
+    "orientation": "landscape",
+    "scaleNum": 1,
+    "scaleDen": 1
+  },
+  "settings": {
+    "dim": {
+      "decimals": 3,
+      "angleDecimals": 2,
+      "textHeight": 3.5,
+      "arrowLength": 3,
+      "arrowWidth": 1,
+      "dotDiameter": 1,
+      "obliqueLength": 3,
+      "extOvershoot": 2,
+      "extGap": 1,
+      "textGap": 1,
+      "tolRatio": 0.7,
+      "term": "arrow"
+    },
+    "text": {
+      "height": 3.5
+    },
+    "centerMark": {
+      "overshoot": 3
+    },
+    "hatch": {
+      "angle": 0.7853981633974483,
+      "spacing": 3
+    },
+    "autoLayer": true,
+    "print": {
+      "colorMode": "black"
+    }
+  },
+  "layers": [
+    {
+      "name": "外形線",
+      "visible": true,
+      "locked": false,
+      "color": "#FFFFFF"
+    },
+    {
+      "name": "中心線",
+      "visible": true,
+      "locked": false,
+      "color": "#FF0000"
+    },
+    {
+      "name": "寸法",
+      "visible": true,
+      "locked": false,
+      "color": "#0000FF"
+    },
+    {
+      "name": "注記",
+      "visible": true,
+      "locked": false,
+      "color": "#FF00FF"
+    },
+    {
+      "name": "想像線",
+      "visible": true,
+      "locked": false,
+      "color": "#FFFFFF"
+    },
+    {
+      "name": "かくれ線",
+      "visible": true,
+      "locked": false,
+      "color": "#FFFFFF"
+    },
+    {
+      "name": "点",
+      "visible": true,
+      "locked": false,
+      "color": "#FFFFFF"
+    }
+  ],
+  "currentLayer": 0,
+  "nextId": 17,
+  "entities": [
+    {
+      "id": 1,
+      "type": "note",
+      "layer": 3,
+      "lineType": "continuous",
+      "weight": "thin",
+      "color": "byLayer",
+      "view": null,
+      "text": "はめあいの許容差（D-52）\n寸法を選び、公差の表示形式を切り替えてください。",
+      "height": null,
+      "tip": "arrow",
+      "pos": {
+        "x": 30,
+        "y": 270,
+        "text": "はめあいの許容差（D-52）\n寸法を選び、公差の表示形式を切り替えてください。"
+      },
+      "leader": null
+    },
+    {
+      "type": "circle",
+      "c": {
+        "x": 50,
+        "y": 210
+      },
+      "r": 5,
+      "id": 2,
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "type": "dim",
+      "layer": 2,
+      "lineType": "continuous",
+      "weight": "thin",
+      "color": "byLayer",
+      "view": null,
+      "kind": "dia",
+      "refs": [],
+      "target": 2,
+      "lines": null,
+      "pos": {
+        "x": 88,
+        "y": 218
+      },
+      "textOffset": null,
+      "prefix": null,
+      "suffix": "",
+      "override": null,
+      "tol": {
+        "kind": "fit",
+        "cls": "H7",
+        "show": "both"
+      },
+      "basic": false,
+      "reference": false,
+      "term": null,
+      "broken": false,
+      "frozen": null,
+      "id": 3
+    },
+    {
+      "id": 4,
+      "type": "note",
+      "layer": 3,
+      "lineType": "continuous",
+      "weight": "thin",
+      "color": "byLayer",
+      "view": null,
+      "text": "H7：記号と許容差",
+      "height": null,
+      "tip": "arrow",
+      "pos": {
+        "x": 40,
+        "y": 190
+      },
+      "leader": null
+    },
+    {
+      "type": "circle",
+      "c": {
+        "x": 230,
+        "y": 210
+      },
+      "r": 5,
+      "id": 5,
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "type": "dim",
+      "layer": 2,
+      "lineType": "continuous",
+      "weight": "thin",
+      "color": "byLayer",
+      "view": null,
+      "kind": "dia",
+      "refs": [],
+      "target": 5,
+      "lines": null,
+      "pos": {
+        "x": 268,
+        "y": 218
+      },
+      "textOffset": null,
+      "prefix": null,
+      "suffix": "",
+      "override": null,
+      "tol": {
+        "kind": "fit",
+        "cls": "G7",
+        "show": "symbol"
+      },
+      "basic": false,
+      "reference": false,
+      "term": null,
+      "broken": false,
+      "frozen": null,
+      "id": 6
+    },
+    {
+      "id": 7,
+      "type": "note",
+      "layer": 3,
+      "lineType": "continuous",
+      "weight": "thin",
+      "color": "byLayer",
+      "view": null,
+      "text": "G7：記号だけ",
+      "height": null,
+      "tip": "arrow",
+      "pos": {
+        "x": 220,
+        "y": 190
+      },
+      "leader": null
+    },
+    {
+      "type": "line",
+      "p1": {
+        "x": 50,
+        "y": 135
+      },
+      "p2": {
+        "x": 50,
+        "y": 145
+      },
+      "id": 8,
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "type": "dim",
+      "layer": 2,
+      "lineType": "continuous",
+      "weight": "thin",
+      "color": "byLayer",
+      "view": null,
+      "kind": "v",
+      "refs": [
+        {
+          "kind": "start",
+          "id": 8
+        },
+        {
+          "kind": "end",
+          "id": 8
+        }
+      ],
+      "target": null,
+      "lines": null,
+      "pos": {
+        "x": 80,
+        "y": 140
+      },
+      "textOffset": null,
+      "prefix": "φ",
+      "suffix": "",
+      "override": null,
+      "tol": {
+        "kind": "fit",
+        "cls": "h6",
+        "show": "values"
+      },
+      "basic": false,
+      "reference": false,
+      "term": null,
+      "broken": false,
+      "frozen": null,
+      "id": 9
+    },
+    {
+      "id": 10,
+      "type": "note",
+      "layer": 3,
+      "lineType": "continuous",
+      "weight": "thin",
+      "color": "byLayer",
+      "view": null,
+      "text": "φ・h6：許容差だけ",
+      "height": null,
+      "tip": "arrow",
+      "pos": {
+        "x": 40,
+        "y": 115
+      },
+      "leader": null
+    },
+    {
+      "type": "circle",
+      "c": {
+        "x": 230,
+        "y": 140
+      },
+      "r": 5,
+      "id": 11,
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "type": "dim",
+      "layer": 2,
+      "lineType": "continuous",
+      "weight": "thin",
+      "color": "byLayer",
+      "view": null,
+      "kind": "dia",
+      "refs": [],
+      "target": 11,
+      "lines": null,
+      "pos": {
+        "x": 268,
+        "y": 148
+      },
+      "textOffset": null,
+      "prefix": null,
+      "suffix": "",
+      "override": null,
+      "tol": {
+        "kind": "fit",
+        "cls": "js6",
+        "show": "both"
+      },
+      "basic": false,
+      "reference": false,
+      "term": null,
+      "broken": false,
+      "frozen": null,
+      "id": 12
+    },
+    {
+      "id": 13,
+      "type": "note",
+      "layer": 3,
+      "lineType": "continuous",
+      "weight": "thin",
+      "color": "byLayer",
+      "view": null,
+      "text": "js6：記号と許容差",
+      "height": null,
+      "tip": "arrow",
+      "pos": {
+        "x": 220,
+        "y": 120
+      },
+      "leader": null
+    },
+    {
+      "type": "circle",
+      "c": {
+        "x": 50,
+        "y": 70
+      },
+      "r": 5,
+      "id": 14,
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "type": "dim",
+      "layer": 2,
+      "lineType": "continuous",
+      "weight": "thin",
+      "color": "byLayer",
+      "view": null,
+      "kind": "dia",
+      "refs": [],
+      "target": 14,
+      "lines": null,
+      "pos": {
+        "x": 88,
+        "y": 78
+      },
+      "textOffset": null,
+      "prefix": null,
+      "suffix": "",
+      "override": null,
+      "tol": {
+        "kind": "fit",
+        "cls": "K4",
+        "show": "both"
+      },
+      "basic": false,
+      "reference": false,
+      "term": null,
+      "broken": false,
+      "frozen": null,
+      "id": 15
+    },
+    {
+      "id": 16,
+      "type": "note",
+      "layer": 3,
+      "lineType": "continuous",
+      "weight": "thin",
+      "color": "byLayer",
+      "view": null,
+      "text": "K4：記号と許容差（小数4桁）",
+      "height": null,
+      "tip": "arrow",
+      "pos": {
+        "x": 40,
+        "y": 50
+      },
+      "leader": null
+    }
+  ]
+}

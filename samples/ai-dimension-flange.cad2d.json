@@ -1,0 +1,206 @@
+{
+  "format": "cad2d",
+  "version": 1,
+  "units": "mm",
+  "sheet": {
+    "size": "A3",
+    "orientation": "landscape",
+    "scaleNum": 1,
+    "scaleDen": 1
+  },
+  "settings": {
+    "dim": {
+      "decimals": 3,
+      "angleDecimals": 2,
+      "textHeight": 3.5,
+      "arrowLength": 3,
+      "arrowWidth": 1,
+      "dotDiameter": 1,
+      "obliqueLength": 3,
+      "extOvershoot": 2,
+      "extGap": 1,
+      "textGap": 1,
+      "tolRatio": 0.7,
+      "term": "arrow"
+    },
+    "text": {
+      "height": 3.5
+    },
+    "centerMark": {
+      "overshoot": 3
+    },
+    "hatch": {
+      "angle": 0.7853981633974483,
+      "spacing": 3
+    },
+    "autoLayer": true,
+    "print": {
+      "colorMode": "black"
+    }
+  },
+  "layers": [
+    {
+      "name": "外形線",
+      "visible": true,
+      "locked": false,
+      "color": "#FFFFFF"
+    },
+    {
+      "name": "中心線",
+      "visible": true,
+      "locked": false,
+      "color": "#FF0000"
+    },
+    {
+      "name": "寸法",
+      "visible": true,
+      "locked": false,
+      "color": "#0000FF"
+    },
+    {
+      "name": "注記",
+      "visible": true,
+      "locked": false,
+      "color": "#FF00FF"
+    },
+    {
+      "name": "想像線",
+      "visible": true,
+      "locked": false,
+      "color": "#FFFFFF"
+    },
+    {
+      "name": "かくれ線",
+      "visible": true,
+      "locked": false,
+      "color": "#FFFFFF"
+    },
+    {
+      "name": "点",
+      "visible": true,
+      "locked": false,
+      "color": "#FFFFFF"
+    }
+  ],
+  "currentLayer": 0,
+  "nextId": 10,
+  "entities": [
+    {
+      "type": "circle",
+      "c": {
+        "x": 110,
+        "y": 115
+      },
+      "r": 50,
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer",
+      "id": 1
+    },
+    {
+      "type": "circle",
+      "c": {
+        "x": 110,
+        "y": 115
+      },
+      "r": 22,
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer",
+      "id": 2
+    },
+    {
+      "type": "circle",
+      "c": {
+        "x": 110,
+        "y": 115
+      },
+      "r": 12,
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer",
+      "id": 3
+    },
+    {
+      "type": "circle",
+      "c": {
+        "x": 145,
+        "y": 115
+      },
+      "r": 4.5,
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer",
+      "id": 4
+    },
+    {
+      "type": "circle",
+      "c": {
+        "x": 127.5,
+        "y": 145.31088913245534
+      },
+      "r": 4.5,
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer",
+      "id": 5
+    },
+    {
+      "type": "circle",
+      "c": {
+        "x": 92.5,
+        "y": 145.31088913245534
+      },
+      "r": 4.5,
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer",
+      "id": 6
+    },
+    {
+      "type": "circle",
+      "c": {
+        "x": 75,
+        "y": 115
+      },
+      "r": 4.5,
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer",
+      "id": 7
+    },
+    {
+      "type": "circle",
+      "c": {
+        "x": 92.49999999999999,
+        "y": 84.68911086754466
+      },
+      "r": 4.5,
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer",
+      "id": 8
+    },
+    {
+      "type": "circle",
+      "c": {
+        "x": 127.5,
+        "y": 84.68911086754466
+      },
+      "r": 4.5,
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer",
+      "id": 9
+    }
+  ]
+}

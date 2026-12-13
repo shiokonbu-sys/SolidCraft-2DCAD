@@ -1,0 +1,437 @@
+{
+  "format": "cad2d",
+  "version": 1,
+  "units": "mm",
+  "sheet": {
+    "size": "A3",
+    "orientation": "landscape",
+    "scaleNum": 1,
+    "scaleDen": 1
+  },
+  "settings": {
+    "dim": {
+      "decimals": 3,
+      "angleDecimals": 2,
+      "textHeight": 3.5,
+      "arrowLength": 3,
+      "arrowWidth": 1,
+      "dotDiameter": 1,
+      "obliqueLength": 3,
+      "extOvershoot": 2,
+      "extGap": 1,
+      "textGap": 1,
+      "tolRatio": 0.7,
+      "term": "arrow"
+    },
+    "text": {
+      "height": 3.5
+    },
+    "centerMark": {
+      "overshoot": 3
+    },
+    "hatch": {
+      "angle": 0.7853981633974483,
+      "spacing": 3
+    },
+    "autoLayer": true,
+    "print": {
+      "colorMode": "black"
+    }
+  },
+  "layers": [
+    {
+      "name": "外形線",
+      "visible": true,
+      "locked": false,
+      "color": "#FFFFFF"
+    },
+    {
+      "name": "中心線",
+      "visible": true,
+      "locked": false,
+      "color": "#FF0000"
+    },
+    {
+      "name": "寸法",
+      "visible": true,
+      "locked": false,
+      "color": "#0000FF"
+    },
+    {
+      "name": "注記",
+      "visible": true,
+      "locked": false,
+      "color": "#FF00FF"
+    },
+    {
+      "name": "想像線",
+      "visible": true,
+      "locked": false,
+      "color": "#FFFFFF"
+    },
+    {
+      "name": "かくれ線",
+      "visible": true,
+      "locked": false,
+      "color": "#FFFFFF"
+    },
+    {
+      "name": "点",
+      "visible": true,
+      "locked": false,
+      "color": "#FFFFFF"
+    }
+  ],
+  "currentLayer": 0,
+  "nextId": 23,
+  "entities": [
+    {
+      "id": 1,
+      "type": "line",
+      "p1": {
+        "x": 207,
+        "y": 105.5
+      },
+      "p2": {
+        "x": 207,
+        "y": 121.5
+      },
+      "layer": 5,
+      "lineType": "hidden",
+      "weight": "thin",
+      "color": "byLayer"
+    },
+    {
+      "id": 2,
+      "type": "line",
+      "p1": {
+        "x": 151,
+        "y": 105.5
+      },
+      "p2": {
+        "x": 151,
+        "y": 121.5
+      },
+      "layer": 5,
+      "lineType": "hidden",
+      "weight": "thin",
+      "color": "byLayer"
+    },
+    {
+      "id": 3,
+      "type": "line",
+      "p1": {
+        "x": 163,
+        "y": 105.5
+      },
+      "p2": {
+        "x": 163,
+        "y": 121.5
+      },
+      "layer": 5,
+      "lineType": "hidden",
+      "weight": "thin",
+      "color": "byLayer"
+    },
+    {
+      "id": 4,
+      "type": "line",
+      "p1": {
+        "x": 215,
+        "y": 105.5
+      },
+      "p2": {
+        "x": 215,
+        "y": 121.5
+      },
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "id": 5,
+      "type": "line",
+      "p1": {
+        "x": 135,
+        "y": 105.5
+      },
+      "p2": {
+        "x": 215,
+        "y": 105.5
+      },
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "id": 6,
+      "type": "line",
+      "p1": {
+        "x": 135,
+        "y": 121.5
+      },
+      "p2": {
+        "x": 215,
+        "y": 121.5
+      },
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "id": 7,
+      "type": "line",
+      "p1": {
+        "x": 135,
+        "y": 105.5
+      },
+      "p2": {
+        "x": 135,
+        "y": 121.5
+      },
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "id": 8,
+      "type": "line",
+      "p1": {
+        "x": 215,
+        "y": 141.5
+      },
+      "p2": {
+        "x": 215,
+        "y": 183.5
+      },
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "id": 9,
+      "type": "line",
+      "p1": {
+        "x": 207,
+        "y": 191.5
+      },
+      "p2": {
+        "x": 135,
+        "y": 191.5
+      },
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "id": 10,
+      "type": "arc",
+      "c": {
+        "x": 207,
+        "y": 183.5
+      },
+      "r": 8.000000000000002,
+      "a0": 0,
+      "a1": 1.5707963267948966,
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "id": 11,
+      "type": "line",
+      "p1": {
+        "x": 135,
+        "y": 191.5
+      },
+      "p2": {
+        "x": 135,
+        "y": 141.5
+      },
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "id": 12,
+      "type": "line",
+      "p1": {
+        "x": 135,
+        "y": 141.5
+      },
+      "p2": {
+        "x": 215,
+        "y": 141.5
+      },
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "id": 13,
+      "type": "circle",
+      "c": {
+        "x": 157,
+        "y": 176.5
+      },
+      "r": 6.000000000000001,
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "id": 14,
+      "type": "line",
+      "p1": {
+        "x": 264,
+        "y": 105.5
+      },
+      "p2": {
+        "x": 264,
+        "y": 121.5
+      },
+      "layer": 5,
+      "lineType": "hidden",
+      "weight": "thin",
+      "color": "byLayer"
+    },
+    {
+      "id": 15,
+      "type": "line",
+      "p1": {
+        "x": 276,
+        "y": 105.5
+      },
+      "p2": {
+        "x": 276,
+        "y": 121.5
+      },
+      "layer": 5,
+      "lineType": "hidden",
+      "weight": "thin",
+      "color": "byLayer"
+    },
+    {
+      "id": 16,
+      "type": "line",
+      "p1": {
+        "x": 277,
+        "y": 105.5
+      },
+      "p2": {
+        "x": 277,
+        "y": 121.5
+      },
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "id": 17,
+      "type": "line",
+      "p1": {
+        "x": 235,
+        "y": 121.5
+      },
+      "p2": {
+        "x": 277,
+        "y": 121.5
+      },
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "id": 18,
+      "type": "line",
+      "p1": {
+        "x": 235,
+        "y": 105.5
+      },
+      "p2": {
+        "x": 235,
+        "y": 121.5
+      },
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "id": 19,
+      "type": "line",
+      "p1": {
+        "x": 235,
+        "y": 105.5
+      },
+      "p2": {
+        "x": 277,
+        "y": 105.5
+      },
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "id": 20,
+      "type": "line",
+      "p1": {
+        "x": 277,
+        "y": 105.5
+      },
+      "p2": {
+        "x": 285,
+        "y": 105.5
+      },
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "id": 21,
+      "type": "line",
+      "p1": {
+        "x": 285,
+        "y": 105.5
+      },
+      "p2": {
+        "x": 285,
+        "y": 121.5
+      },
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    },
+    {
+      "id": 22,
+      "type": "line",
+      "p1": {
+        "x": 285,
+        "y": 121.5
+      },
+      "p2": {
+        "x": 277,
+        "y": 121.5
+      },
+      "layer": 0,
+      "lineType": "continuous",
+      "weight": "thick",
+      "color": "byLayer"
+    }
+  ]
+}
