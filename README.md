@@ -1,14 +1,14 @@
 # 2D製図CAD
 
-**[Windows版のZIPをダウンロード](https://github.com/shiokonbu-sys/SolidCraft-2DCAD/releases/latest/download/2DCAD-Windows.zip)**　現在の配布版は **v0.3.6** です（Windows 10・11、64ビット x64）。
+**[Windows版のZIPをダウンロード](https://github.com/shiokonbu-sys/SolidCraft-2DCAD/releases/latest/download/2DCAD-Windows.zip)**　現在の配布版は **v0.3.7** です（Windows 10・11、64ビット x64）。
 
 ダウンロードした `2DCAD-Windows.zip` を右クリックして **「すべて展開」** を選び、展開先の **`2DCAD.exe`** をダブルクリックしてください。
 
-**v0.3.6では、線の多い図面で[SolidCraft連携](#solidcraftの3dモデルから図面を作る)と[自動検図](#自動検図)を高速化しました。**
+**v0.3.7では、自動寸法で寸法補助線が外形線に重なる問題を修正しました。**
 
-- Windows版は主投影図と上下左右の計5方向を先に準備します。等角図などの計算中も、準備できた図から配置できます。
-- 投影図を置くときのマウス移動や、配置後のズーム・画面移動が軽くなりました。
-- 自動検図で不足寸法の候補を選んだときの緑色の仮表示と、確認後の一括追加の待ち時間を短縮しました。
+- 自動寸法と[自動検図](#自動検図)で段差の寸法を追加するときは、余白があれば段差に近い側に配置します。
+- 主図の水平・垂直寸法では、太い外形線と重なる区間だけ寸法補助線を空けます。画面・印刷・SVG・DXFに同じ処理を適用します。
+- 保存済みの図面は、手動で入れた寸法も含めて、寸法値・測定点・配置を保ったまま表示が変わります。
 
 [ブラウザー版・ソース・サンプルをダウンロード](https://github.com/shiokonbu-sys/SolidCraft-2DCAD/releases/latest/download/2DCAD-source.zip) · [リリース一覧](https://github.com/shiokonbu-sys/SolidCraft-2DCAD/releases)
 
