@@ -420,5 +420,14 @@
       },
       "leader": null
     }
-  ]
+  ],
+  "schema_version": "1.1",
+  "unit": "mm",
+  "angle_unit": "rad",
+  "tolerances": {
+    "geom": 0.000001,
+    "machining": 0.00005
+  },
+  "blocks": [],
+  "ignored_warnings": []
 }
