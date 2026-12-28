@@ -6,6 +6,11 @@
 
 ### 日本語
 
+- **A4 電卓検算ガイド**　「信頼性テスト」→「電卓で確かめる」で、手順を横に表示しながら作図できます。見本を自動で描くこともできます。25点の表で電卓用の式・理論値と今の図面の実測値を比較し、結果は印刷用HTML、見本はDXFで保存できます。日本語・英語・簡体字中国語・韓国語に対応しています。
+- 図面の新規・別名保存やA4検算シートなどの書き出しでは、用途や図面名と日時が入った候補を表示します。Windowsの保存画面に種類を示し、形式に合わない拡張子や予約名をチェックします。上書き保存は元の名前を使います。
+- 25点のうち、傾けた楕円の交点3点（P18〜P20）は近似による誤差があるため、実測値を参考表示し、合否には含めません。2DCADでDXFを読み直すと楕円と単独点は省かれます。編集用には元の `.cad2d.json` も残してください。
+- `2DCAD.exe` は未署名のため、初回起動時にWindowsのSmartScreenが保護画面を表示することがあります。ZIPを保存したフォルダーでPowerShellを開き、`Get-FileHash -LiteralPath .\2DCAD-Windows.zip -Algorithm SHA256` の値を同じ版のリリースノートと照合してください。入手先が不明な場合や値が違う場合は実行しないでください。ブラウザーだけで試すには、単体の `cad.html` またはソースZIP内の `dist/cad.html` を開きます。
+
 - 作図や寸法、編集などのコマンドを終了した後、作図領域を右クリックすると画面下に表示されたコマンドをもう一度使えます。
 
 - 画面の「信頼性テスト」で図面のチェック、保存・再読み込み、DXF入出力の22項目を確認し、日本語・英語・簡体字中国語・韓国語で結果を表示できるようにしました。
@@ -15,6 +20,11 @@
 - 円弧を含むR面取りなどは未対応で、今後の検討項目です。外部CAD/CAMでの実測も今後の予定です。試験値は実際の加工精度を保証するものではありません。
 
 ### English
+
+- **A4 calculator guide** — Choose **Check with a calculator** in the reliability test. Follow the steps beside your drawing or generate the sample. Compare formulas and expected coordinates with measurements at 25 points. Save the results as a printable HTML sheet or the sample as DXF. The guide supports Japanese, English, Simplified Chinese and Korean.
+- New drawings, Save As and exports such as the A4 sheet now suggest a descriptive name with the local date and time. Windows shows the file type and checks extensions and reserved names. Saving an existing drawing keeps its original name.
+- Three ellipse intersections (P18–P20) are approximate. Their measured errors are shown for reference and excluded from the pass count. The 2DCAD DXF importer skips ellipses and standalone points. Keep the original `.cad2d.json` for editing.
+- Windows SmartScreen may warn on the first launch because `2DCAD.exe` is unsigned. Run `Get-FileHash -LiteralPath .\2DCAD-Windows.zip -Algorithm SHA256` in PowerShell in the download folder and compare the ZIP hash with the release notes for this version. If the source is unknown or the hash differs, do not run it. To try the app in a browser, open `cad.html` or `dist/cad.html` from the source ZIP.
 
 - After a tool ends, right-click the canvas in Select mode to start it again. The status bar shows which tool will start.
 
