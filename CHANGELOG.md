@@ -1,5 +1,23 @@
 # 変更履歴 / Changelog
 
+## v0.4.2
+
+[リリースノートと配布ファイルの照合 / Release notes and checksums](docs/releases/v0.4.2.md)
+
+### 日本語
+
+- SolidCraft 0.77.0の図面DXFを開けなかった原因は、2DCADがDXF 2000（AC1015）の図面に未対応だったことです。R12・R13・R14・2000・2004・2007・2010を追加し、2013・2018と合わせて9世代のテキストDXFを読み込めます。出力は2018形式です。
+- 文字の輪郭に使われる一部のスプラインを読み込み、線種・線幅の復元を改善しました。読込時のエラーや警告は日本語・英語・簡体字中国語・韓国語で表示します。信頼性テストにはDXFの9世代の確認を追加しました。
+- 条件の合う用紙DXFでは図枠をレイヤー8へ分離します。自動寸法と自動検図で別形状の同径円や角度が異なる隅Rを区別し、原点の表示切替と中央移動を分けました。
+- [寸法線による領域分割や、原点・縮尺・かくれ線・線属性の残課題](docs/dxf-follow-up.md)には今後順次対応します。
+
+### English
+
+- Fixed the AC1015 error when opening DXF 2000 drawings exported by SolidCraft. The importer now supports nine text DXF versions from R12 through 2018. DXF export stays at 2018.
+- Improved spline outlines for lettering, line types and line weights. DXF warnings and errors follow the selected language. The reliability test now checks all nine versions.
+- Recognized sheet borders move to layer 8. Automatic dimensioning and drawing checks distinguish more equal-diameter circles and corner radii. Showing the origin and centering the view are separate controls.
+- We plan to address dimension lines that split extrusion profiles, drawing origins and scales, hidden lines, and remaining display differences in stages.
+
 ## v0.4.1
 
 [リリースノートと配布ファイルの照合 / Release notes and checksums](docs/releases/v0.4.1.md)
