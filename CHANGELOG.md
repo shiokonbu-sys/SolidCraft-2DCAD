@@ -1,5 +1,21 @@
 # 変更履歴 / Changelog
 
+## v0.4.1
+
+[リリースノートと配布ファイルの照合 / Release notes and checksums](docs/releases/v0.4.1.md)
+
+### 日本語
+
+- 「解析」に交点一致検証を追加しました。交点の座標、3要素以上の最大のズレ、測定原点からの相対座標を確認できます。楕円・楕円弧を含む結果は参考値です。
+- 線分の端が円弧に接していても、丸め誤差で「実交点なし」と表示される場合を修正しました。作図中は接点や同時交点を優先し、Tabで個別の交点や端点に切り替えられます。
+- 図面原点とXY軸を見やすくし、原点へ移動できるようにしました。A4電卓検算の入口を目立たせ、主表25点と補足4穴に計算の途中式を追加しました。
+
+### English
+
+- Check intersection coordinates and the maximum spread across three or more objects. Set a temporary measurement origin to see relative coordinates. Results involving ellipses or elliptical arcs are estimates.
+- Fixed a rounding issue that could hide a valid contact at the end of a line segment touching an arc. Press Tab to cycle through shared intersections, contacts, individual crossings and endpoints.
+- The drawing origin is easier to find. The A4 calculator guide now shows how to derive the coordinates of all 25 sample points and four additional hole centers.
+
 ## v0.4.0
 
 [リリースノートとファイルの照合方法 / Release notes and checksums](docs/releases/v0.4.0.md)
