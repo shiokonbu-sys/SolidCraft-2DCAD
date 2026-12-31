@@ -1,18 +1,24 @@
 # 2D製図CAD
 
-**[Windows版のZIPをダウンロード](https://github.com/shiokonbu-sys/SolidCraft-2DCAD/releases/latest/download/2DCAD-Windows.zip)**　**v0.4.2**（Windows 10・11、64ビット x64）
+**[Windows版のZIPをダウンロード](https://github.com/shiokonbu-sys/SolidCraft-2DCAD/releases/latest/download/2DCAD-Windows.zip)**　**v0.4.3**（Windows 10・11、64ビット x64）
 
 ダウンロードした `2DCAD-Windows.zip` を右クリックして **「すべて展開」** を選び、展開先の **`2DCAD.exe`** をダブルクリックしてください。
 
-[ブラウザーで試すための単体HTML](https://github.com/shiokonbu-sys/SolidCraft-2DCAD/releases/latest/download/cad.html) · [ソースコードとサンプルのZIP](https://github.com/shiokonbu-sys/SolidCraft-2DCAD/releases/latest/download/2DCAD-source.zip) · [変更点とSHA-256](https://github.com/shiokonbu-sys/SolidCraft-2DCAD/releases/tag/v0.4.2)
+[ブラウザーで試すための単体HTML](https://github.com/shiokonbu-sys/SolidCraft-2DCAD/releases/latest/download/cad.html) · [ソースコードとサンプルのZIP](https://github.com/shiokonbu-sys/SolidCraft-2DCAD/releases/latest/download/2DCAD-source.zip) · [変更点とSHA-256](https://github.com/shiokonbu-sys/SolidCraft-2DCAD/releases/tag/v0.4.3)
 
-**v0.4.2で、SolidCraftから書き出した図面DXFを開けるようにしました。**
+**v0.4.3では、SolidCraftで表示中のボディだけを図面にできます。** 1つだけ図面にしたいときは、「2D図面」→「作図対象」→「ボディを個別指定」で対象を選びます。断面図や注釈用3D投影図にも反映されます。
+
+**What's new in v0.4.3** — The SolidCraft plugin now draws visible bodies by default. You can also pick individual bodies or include them all. The choice applies to sections and 3D views for annotation. A linked drawing still stores the whole model, including hidden bodies.
+
+For a 2:1 DXF, click the scale indicator at the bottom and check a known length before applying the correction. In **Drawing check**, drag around the part and filter suggestions by size or type. Select dimensions to change **Arrow placement** together. [Release notes and checksums](https://github.com/shiokonbu-sys/SolidCraft-2DCAD/releases/tag/v0.4.3)
+
+**SolidCraftの図面DXFを開くには**
 
 SolidCraft 0.77.0の図面を開くと `AC1015` と表示されて止まる原因は、2DCADがDXF 2000形式の図面に対応していなかったことです。読込対象をR12〜2018の9世代のテキストDXFに広げました。同じファイルを **「開く」** から選んでください。エラーや警告も選択中の言語で表示します。
 
 **DXFの残課題**　寸法が線や文字の輪郭に分かれている場合、SolidCraftに戻すと寸法線で押し出し領域が分かれることがあります。寸法の分離、原点・縮尺、かくれ線や線の見た目の扱いは[今後順次改善します](docs/dxf-follow-up.md)。
 
-**Opening a SolidCraft drawing in v0.4.2** — If you saw `AC1015`, 2DCAD could not read the DXF 2000 drawing exported by SolidCraft. Select **Open** and try the same DXF again. The importer now reads nine text DXF versions from R12 through 2018. We tested drawings exported by SolidCraft 0.77.0. Dimension lines can still split an extrusion profile when you bring the drawing back into a SolidCraft sketch. [Release notes and remaining issues](https://github.com/shiokonbu-sys/SolidCraft-2DCAD/releases/tag/v0.4.2)
+**Opening a SolidCraft drawing** — Use **Open** for text DXF files from R12 through 2018, including DXF 2000 (`AC1015`). Dimension lines can still split an extrusion profile when you bring the drawing back into a SolidCraft sketch.
 
 **交点と作図精度の確かめ方**
 
@@ -60,7 +66,7 @@ SOLID CRAFT と連携ができ、作成した３Ｄを取り込み編集でき�
 | --- | --- |
 | Windows版 | Windows 10・11 x64、Microsoft Edge WebView2 Runtime。Node.jsは同梱 |
 | 単体HTML版 | ChromeまたはEdge。基本の作図・保存・印刷はオフラインで可能 |
-| SolidCraft連携 | Windows版SolidCraftとそのCLI。0.46.2・0.52.0・0.62.0・0.67.1・0.68.0で確認。ほかの版では警告を表示して続行 |
+| SolidCraft連携 | Windows版SolidCraftとそのCLI。0.46.2・0.52.0・0.62.0・0.67.1・0.68.0・0.78.0で確認。ボディ指定は0.78.0で確認。ほかの版では警告を表示して続行 |
 | AIで作図・修正 | インターネット接続と利用するAIのアカウント。CADから直接送る場合は各社の公式ツールも必要 |
 
 GitHubのリポジトリで **Releases → 対象のリリース → Assets** を開き、用途に合うファイルをダウンロードします。
@@ -108,6 +114,20 @@ Windows版は「設定」→「Windows版の自動更新」をオンにすると
 **図枠だけを隠すには、8「図枠」の目のアイコンを押します。** 図枠は初期状態で表示・ロックされ、自動寸法と自動検図の外形候補から外れます。A4電卓検算の見本でも同じ操作ができます。
 
 SolidCraftの図面DXFを開くと、用紙と内枠、四辺中央の目印が一致した場合に図枠を部品の `VISIBLE` から分けます。判別できた外枠・目盛り・表題欄の外周も分けます。通常のDXF出力では表示中の図枠を `BORDER` に書き出します。**寸法線、文字、表題欄の内部罫線は残ります。** 加工に使う場合は、[寸法線による領域の分割や原点・尺度の注意点](docs/dxf-follow-up.md)も確認してください。
+
+**DXFの寸法が実物と違うとき**　DXFを開くと、画面下部に尺度ボタンが出ます。開いただけでは図形の大きさは変わりません。寸法を入れる前に、ボタンを押して既知の長さや穴径と照合してください。
+
+丸の色の意味を知りたいときは、尺度ボタンにカーソルを合わせて約0.7秒待つと、ファイルの種類、保存状態、次の操作が図解で表示されます。新規図面や通常のJSONに尺度ボタンはありません。その場合は「図面情報」の「尺度」の数値にカーソルを合わせてください。
+
+| 丸の色 | 状態と操作 |
+| --- | --- |
+| 🟡 黄 | SolidCraft標準の表題欄から読み取った推定尺度です。例として2:1で直径24 mmなら、補正後は12 mmです。プレビューで確認して「実寸に補正」を押します。 |
+| 🔴 赤 | 尺度が未確認です。元の「図面上」と「実物」の比を手動で入力します。すでに実寸なら1:1を指定します。 |
+| 🔵 青 | 利用者が尺度を確認済みです。もう一度押すと修正できます。直後ならCtrl+Zで取り消せます。 |
+
+補正は非表示の層や追加した図形も含む図面全体に適用し、用紙上の配置を保ちます。異なる尺度の投影図が混在する場合は適用しないでください。図形を参照する寸法は更新されますが、文字として書かれた寸法値は変わりません。確認状態を残すには図面をJSONで保存してください。「設定」の尺度は用紙上の倍率を変える操作です。
+
+**DXF scale** — Click the scale button at the bottom of the window. Yellow shows an estimate from the title block. Red means you need to enter the drawing-to-actual ratio. Check a known length or diameter in the preview before applying. Blue means you confirmed the ratio. The correction affects the whole drawing. Skip it if the views have different scales.
 
 左上はこれから作る要素の作成先です。既存の図形を別の層へ移すには、図形を選び、右の **プロパティ → 所属レイヤ** を変更します。非表示・ロック中の層は作図先や移動先に選べません。
 
@@ -200,7 +220,24 @@ SolidCraftの図面DXFを開くと、用紙と内枠、四辺中央の目印が�
 
 画面上部の **「信頼性テスト」** を押すと、お使いの環境で2DCADが想定どおりに動くかを確認できます。テスト用の図面を使うので、作業中の図面や操作履歴は変わりません。
 
-たとえば、図面を10回保存して開き直し、線の位置や円の大きさが元の図面と合っているかを調べます。結果は次の4つに分けて表示します。
+1回のクリックで **基本検査22項目、幾何演算・作図精度6項目、DXF読込9世代** をまとめて確認します。A4見本を自分で作図する必要はありません。
+
+**幾何演算・作図精度** では、同じ作図結果を2通りの方法で確かめます。たとえばスナップでは、吸着した位置を調べたうえで、そこに引いた線を保存して開き直し、端点の位置を別の式で確かめます。
+
+| テスト | 作図検証 | 独立検算 |
+| --- | --- | --- |
+| 4要素の交点一致 | A4見本のP9で3円と直線の全6組を比較。1円を100 nm動かすと不一致になるか | 3円の連立方程式を解き、6組の交点が3円と線分のすべてに乗るか |
+| 円弧の交点 | 円弧同士の0.5°の交差や線分との交点、延長上の点の除外を確認 | 円弧をたどり、交点を含む区間を半分ずつ絞って個数と位置を照合 |
+| 共通接線 | 両端の位置と、円の中心から線までの距離を確認 | 接点で半径と接線が直角になるか |
+| 接円 | 円の中心、両接点と中心間距離を確認 | 接点が両中心を結ぶ線上にあり、半径の比で線を分けるか |
+| スナップ精度 | 3倍率で計15回、吸着位置と参照先を確認 | メモリ上で保存・再読込した線の端点を元の図形から検算 |
+| 連続編集 | 長穴の移動・回転・鏡像反転を計32回行い、毎回の位置と形を確認 | 各操作を逆にたどり、直前の位置や辺の長さ、面積、つなぎ目を確認 |
+
+**両方が基準を満たし、わざと加えたずれを両方で検出できた項目だけが合格**です。通常のずれは50 nm未満、連続編集は10 nm未満が基準です。検出できるかを調べるときは、各項目の測定結果をコピーし、1点のX座標を100 nm（0.0001 mm）ずらします。「実測値を見る」と保存したHTMLでは、通常の結果とずらした結果を分けて確認できます。
+
+傾斜楕円と直線の交点（P18〜P20）は参考値として別に表示し、未検出の場合は注意を出します。これらはテスト図形に対するアプリ内での測定結果です。
+
+**基本検査** では、たとえば図面を10回保存して開き直し、線の位置や円の大きさが元の図面と合っているかを調べます。
 
 | テスト | 確認すること |
 | --- | --- |
@@ -209,7 +246,7 @@ SolidCraftの図面DXFを開くと、用紙と内枠、四辺中央の目印が�
 | DXFへの書き出し | 他のCADに渡すファイルに、穴の直径や寸法の表示が指定どおりに記録されるか |
 | DXFの読み込み | 回転・反転した図形の向きや、日本語の文字を正しく読み込めるか |
 
-**「全22項目に合格しました」** は基本検査の結果です。続く **「追加検査　DXF読込」** では、R12から2018までの9世代のテスト図面を開き、線・円・円弧・閉じた輪郭・日本語を確認します。すべて通ると **9/9** と表示します。注意や不合格が出たときは、該当する世代と「テストの詳細を見る」を確認してください。
+**「追加検査　DXF読込」** では、R12から2018までの9世代のテスト図面を開き、線・円・円弧・閉じた輪郭・日本語を確認します。すべて通ると **9/9** と表示します。注意や不合格が出たときは、該当する項目と「テストの詳細を見る」を確認してください。
 
 <details>
 <summary>詳しい測定結果や元データを確認するには</summary>
@@ -235,7 +272,11 @@ SolidCraftの図面DXFを開くと、用紙と内枠、四辺中央の目印が�
 
 手作業やAIで寸法を入れた図面、SolidCraftから配置した投影図をPC内で検図できます。外部AIへの接続は不要です。
 
-**すべての不足候補を追加する場合**　「自動検図」→「すべて選択」→ 仮表示を確認して「選択した○件を追加」の3クリックです。
+**候補が多いとき**　検図中に調べる部分をドラッグで囲みます。左から右へ囲むと枠内の図形だけ、右から左へ囲むと枠に触れた図形も対象です。未選択なら図面全体を調べます。最小寸法と種類で絞り込めます。小径穴と隅Rは初期設定で下限より小さくても残ります。図解は **HELP** で開きます。
+
+**表示中の不足候補をすべて追加する場合**　「自動検図」→「すべて選択」→ 仮表示を確認して「選択した○件を追加」の3クリックです。
+
+**矢印が隣の寸法と重なるとき**　寸法を選択し、プロパティの「矢印の配置」で「自動」「内側」「外側」の図を選びます。水平・垂直・平行・角度・直径寸法は複数まとめて変更できます。矢印の先端位置と寸法値は変わりません。
 
 1. 図面を開き、上部の「出力」の右にある **「自動検図」** を押します。「寸法」→「解析」→「自動検図」からも開けます。
 2. 右側の **「不足候補」** で「すべて選択」、分類名、個別の行のいずれかをクリックします。不要なものだけチェックを外せます。表示位置や倍率はそのままで、行にマウスを合わせると対象が黄色、選択すると青色になります。
@@ -359,6 +400,10 @@ SolidCraft 0.67.1以降では、連携後に「モデル」と「表示」に2�
 ## SolidCraftの3Dモデルから図面を作る
 
 SolidCraftは、スケッチや押し出しで部品を設計できるパラメトリック3D CADです。連携するPCにWindows版を用意してください。[SolidCraftの公式ダウンロード](https://github.com/tangency-labs/solidcraft/releases)
+
+**作図対象の選び方**　SolidCraftの「2D図面」と「注釈用3D投影図」では、初期設定の「表示中のボディのみ」で目のマークがオンのボディを投影します。「ボディを個別指定」なら1個以上を選べます。「すべてのボディ」は非表示のものも含めます。元のモデルの表示状態は変わりません。
+
+**共有時の注意**　通常の連携図面（JSON）には、作図対象の指定と一緒に非表示分も含む3Dモデル全体が保存されます。再読込後の追加投影・断面図も同じ対象で作成します。作図対象の記録がない旧図面は従来どおり全体が対象です。
 
 Windows版2DCADで **SolidCraftと連携する** を1回押します。「SolidCraft連携を解除」に変われば設定完了です。現在のWindowsユーザーにプラグインを登録し、受け渡し専用フォルダーへの読み書きを許可します。単体HTML版をソース一式から使う場合は、Node.js 20以上を用意し、初回に `SolidCraft-2DCAD.cmd` を実行して「はい」を選びます。
 

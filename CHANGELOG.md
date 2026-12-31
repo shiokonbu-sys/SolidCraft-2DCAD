@@ -1,5 +1,25 @@
 # 変更履歴 / Changelog
 
+## v0.4.3
+
+[リリースノートと配布ファイルの照合 / Release notes and checksums](docs/releases/v0.4.3.md)
+
+### 日本語
+
+- SolidCraftの「2D図面」と「注釈用3D投影図」は表示中のボディだけを初期の作図対象にしました。個別指定や全ボディにも切り替えられます。追加投影と断面図にも同じ指定を使います。
+- DXFの尺度を表題欄から推定し、既知の寸法と照合してから実寸に補正できます。推定できないときは手入力できます。
+- 自動検図をドラッグで指定した範囲に絞り、最小寸法や種類で候補を選べます。小径穴と隅Rを残す設定と図解HELPを追加しました。
+- 水平・垂直・平行・角度・直径寸法の矢印を、自動・内側・外側から選べます。複数の寸法も一括で変更できます。
+- 信頼性テストに幾何演算・作図精度の6項目を追加しました。作図結果を別の方法でも検算し、意図的に加えたずれを両方で検出できるか確認します。
+
+### English
+
+- SolidCraft drawings now use visible bodies by default. Pick individual bodies or include them all. The choice also applies to additional views, sections and 3D views for annotation.
+- Preview a scale estimated from the DXF title block or enter a ratio manually. Check a known dimension before applying the correction.
+- Drag to limit Drawing check to an area. Filter by minimum size or dimension type and keep small holes and corner radii. Illustrated help is available in the panel.
+- Select one or more linear, angular or diameter dimensions to place both arrows inside, outside or automatically.
+- Six new geometry checks verify the same result in two ways. Each check also tests whether both methods detect a deliberate offset.
+
 ## v0.4.2
 
 [リリースノートと配布ファイルの照合 / Release notes and checksums](docs/releases/v0.4.2.md)
